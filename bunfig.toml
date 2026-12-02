@@ -1,4 +1,4 @@
 [install]
 linker = "isolated"
 minimumReleaseAge = 604800  # 7 days in seconds
-minimumReleaseAgeExcludes = ["@pierre/diffs"]
+minimumReleaseAgeExcludes = ["@pierre/diffs", "cross-spawn", "ws", "minimatch"]
