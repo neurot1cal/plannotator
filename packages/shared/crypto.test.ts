@@ -108,7 +108,7 @@ describe("full pipeline: compress → encrypt → decrypt → decompress", () =>
 
 // --- Integration tests (hit live paste service) ---
 
-describe("live paste service E2E", () => {
+describe.skipIf(process.env.PLANNOTATOR_LIVE_TESTS !== "1")("live paste service E2E", () => {
   test("encrypt → POST → GET → decrypt → decompress", async () => {
     // 1. Compress
     const compressed = await compress(SAMPLE_PAYLOAD);
